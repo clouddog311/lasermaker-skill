@@ -1,0 +1,4 @@
+interface:
+  display_name: "LaserMaker 圆角笔筒工坊"
+  short_description: "用电脑操作制作圆角笔筒，按当次课程与设备要求分层、排版、验收"
+  default_prompt: "用 $lasermaker-pen-holder 按我这次提供的尺寸和课程要求制作可编辑笔筒工程，保留原稿，未确认的加工参数留待核对。"

@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.lcpx
+*.lcp
+*.dxf
+*.zip
+.venv/
+.env*
+/local/
+.DS_Store
+Thumbs.db
