@@ -1,0 +1,4 @@
+interface:
+  display_name: "LaserMaker 作图助手"
+  short_description: "用电脑操作辅助激光作图、矢量转换、结构设计、分层排版与工程检查"
+  default_prompt: "用 $lasermaker 按我这次的图案、尺寸和设备要求制作或检查图纸，缺少的加工参数单列待确认。"
