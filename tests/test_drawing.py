@@ -4,7 +4,7 @@ from xml.etree import ElementTree as ET
 
 from test_skill import ROOT, SCRIPTS, fixture
 
-# test_skill adds the bundled scripts directory to sys.path.
+# isort: split
 
 from arrange import arrange
 from draw import build
